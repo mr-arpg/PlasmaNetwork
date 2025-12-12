@@ -1,6 +1,6 @@
 # PlasmaNetwork ⚛️
 
-Welcome to this project focused on applying ML to understand and visualize complex chemical reaction networks.
+Welcome to this project focused on applying Machine Learning (ML) to understand and visualize complex chemical reaction networks.
 
 Reaction mechanisms often include vast amounts of data, making it challenging to pinpoint the most crucial reactions driving a system's behavior. This project provides a workflow to tackle this by:
 
